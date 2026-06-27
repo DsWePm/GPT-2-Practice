@@ -1,0 +1,23 @@
+{
+  "name": "Tongjilibo/THUCNews",
+  "cache_dir": "./.cache",
+  "train_ratio": 0.8,
+  "val_ratio": 0.1,
+  "test_ratio": 0.1,
+
+  "max_seq_len": 2048,
+
+  "d_model": 768,
+  "n_layers": 12,
+  "n_heads": 12,
+  "d_ff": 3072,
+  "dropout": 0.1,
+  "vocab_size": 0,
+
+  "batch_size": 128,
+
+  "save_dir": "./checkpoints",
+  "save_every": 1,
+
+  "seed": 42
+}
