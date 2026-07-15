@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+
+# 数据缓存 / 模型权重（体积大，勿入库）
+.cache/
+gpt/.cache/
+checkpoints/
+*.pt
+
+# IDE
+.idea/
